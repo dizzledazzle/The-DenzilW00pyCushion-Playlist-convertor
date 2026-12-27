@@ -1,0 +1,6 @@
+{
+  "name": "TheDizzleRekordbox Playlist convertor",
+  "description": "Convert Rekordbox TXT, XML, CUE, M3U, CSV, and pasted playlists into clean Mixcloud, YouTube, SoundCloud, CUE, and CSV tracklists right in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
